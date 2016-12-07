@@ -24,3 +24,4 @@ Sprintwoche(n) bis zum 8. Dezember 2016:
 - Flugzeug ( Datei(n): Flugzeug_1.png; FLugzeug_1.rar)
 
 - Synchronsprecher gesucht und gefunden
+- Hintergrundgeräusche rausgesucht
