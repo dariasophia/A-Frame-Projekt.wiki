@@ -1,10 +1,10 @@
 Sprintwoche(n) bis zum 8. Dezember 2016:
 
 - Rohfassung des Drehbuchs angefertigt
-- Fertiges Drehbuch (Datei: Drehbuch_Transmedia.pdf) angefertigt
+- Fertiges Drehbuch angefertigt
 
 - selbst Modellierte Objekte:
-- Eiscreme (Datei: icecream.obj)
+- Eiscreme 
 - Seil 
 - Teehaus
 - Parkboden
@@ -21,7 +21,7 @@ Sprintwoche(n) bis zum 8. Dezember 2016:
 - Shora
 - Taschentuch
 - Jacke
-- Flugzeug ( Datei(n): Flugzeug_1.png; FLugzeug_1.rar)
+- Flugzeug 
 
 - Synchronsprecher gesucht und gefunden
 - Hintergrundgeräusche rausgesucht
